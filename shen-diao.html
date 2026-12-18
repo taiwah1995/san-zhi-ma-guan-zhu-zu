@@ -714,27 +714,27 @@
       <!-- Health -->
       <div class="section-title" id="sec-health">
         <h2>🩷 健康紀錄</h2>
-        <p class="sub">公開紀錄，並非馬房內部獸醫報告</p>
+        <p class="sub">只列馬會公佈的獸醫紀錄；無公開紀錄不等於無傷患，公開晨操紀錄亦不是獸醫報告</p>
         <div class="rule"></div>
       </div>
-      <ul>
-        <li style="display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border)">
-          <span class="tnum" style="flex-shrink:0;font-size:14px;font-weight:600">12月13日</span>
-          <div style="font-size:14px"><span style="font-weight:600">13/12 賽後獸醫檢查</span><span style="color:var(--dim)"> — 口內有血，此外無明顯異常；無再出賽要求</span></div>
-        </li>
-        <li style="display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border)">
-          <span class="tnum" style="flex-shrink:0;font-size:14px;font-weight:600">10月19日</span>
-          <div style="font-size:14px"><span style="font-weight:600">19/10 贏馬後樣本檢驗</span><span style="color:var(--dim)"> — 一切正常</span></div>
-        </li>
-        <li style="display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--border)">
-          <span class="tnum" style="flex-shrink:0;font-size:14px;font-weight:600">10月4日</span>
-          <div style="font-size:14px"><span style="font-weight:600">04/10 賽後獸醫檢查</span><span style="color:var(--dim)"> — 並無發現任何明顯異常之處</span></div>
-        </li>
-        <li style="display:flex;gap:12px;padding:10px 0">
-          <span class="tnum" style="flex-shrink:0;font-size:14px;font-weight:600">3月27日</span>
-          <div style="font-size:14px"><span style="font-weight:600">左前腿不良於行</span><span style="color:var(--dim)"> — 2026-04-08 通過獸醫檢查，其後恢復快操</span></div>
-        </li>
-      </ul>
+      <section aria-label="健康紀錄">
+        <div style="padding:10px 0;border-bottom:1px solid var(--border)">
+          <p style="font-size:14px;font-weight:600">13/12/2026 · 賽後獸醫檢查</p>
+          <p style="margin-top:2px;font-size:12px;color:var(--dim)">口內有血，此外無明顯異常；無再出賽要求</p>
+        </div>
+        <div style="padding:10px 0;border-bottom:1px solid var(--border)">
+          <p style="font-size:14px;font-weight:600">19/10/2026 · 贏馬後樣本檢驗</p>
+          <p style="margin-top:2px;font-size:12px;color:var(--dim)">一切正常</p>
+        </div>
+        <div style="padding:10px 0;border-bottom:1px solid var(--border)">
+          <p style="font-size:14px;font-weight:600">04/10/2026 · 賽後獸醫檢查</p>
+          <p style="margin-top:2px;font-size:12px;color:var(--dim)">並無發現任何明顯異常之處</p>
+        </div>
+        <div style="padding:10px 0;border-bottom:1px solid var(--border)">
+          <p style="font-size:14px;font-weight:600">27/03/2026 · 左前腿不良於行</p>
+          <p style="margin-top:2px;font-size:12px;color:var(--dim)">2026-04-08 通過獸醫檢查，其後恢復快操</p>
+        </div>
+      </section>
       <p style="margin-top:8px;font-size:14px;line-height:1.7">以公開資料睇：13/12 賽後獸醫檢查口內有血、此外無明顯異常，無再出賽要求，先賽後休整。除 27/03 左前腿嗰次同今次口內有血之外，至今無其他新傷患紀錄；體重由舊馬房時期 1072–1074 磅回升到贏馬 1128 磅後穩定，13/12 排位體重 1127 磅。</p>
 
       <!-- Market heat -->
@@ -838,14 +838,14 @@
       <!-- Daily log -->
       <div class="section-title">
         <h2>🖌️ 每日紀錄</h2>
-        <p class="sub">最新在前 · 只顯示最近 10 次</p>
+        <p class="sub">最新在前 · 完整歷史紀錄</p>
         <div class="rule"></div>
       </div>
       <section aria-label="每日紀錄">
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="true" aria-label="12月18日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="true" aria-label="12月18日（星期五）每日紀錄詳情">
             <span class="log-pill">持平</span>
-            <span class="log-line">12月18日 · 晨操未見，待核補錄</span>
+            <span class="log-line">12月18日（星期五） · 晨操未見，待核補錄</span>
             <span class="log-chev" aria-hidden="true">▾</span>
           </button>
           <div class="log-detail">
@@ -854,9 +854,9 @@
           </div>
         </article>
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月17日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月17日（星期四）每日紀錄詳情">
             <span class="log-pill">持平</span>
-            <span class="log-line">12月17日 · 賽後踱步，快操未見</span>
+            <span class="log-line">12月17日（星期四） · 賽後踱步，快操未見</span>
             <span class="log-chev" aria-hidden="true">▸</span>
           </button>
           <div class="log-detail" hidden>
@@ -865,9 +865,9 @@
           </div>
         </article>
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月16日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月16日（星期三）每日紀錄詳情">
             <span class="log-pill">持平</span>
-            <span class="log-line">12月16日 · 踱步連日，靜待快操</span>
+            <span class="log-line">12月16日（星期三） · 踱步連日，靜待快操</span>
             <span class="log-chev" aria-hidden="true">▸</span>
           </button>
           <div class="log-detail" hidden>
@@ -876,9 +876,9 @@
           </div>
         </article>
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月15日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月15日（星期二）每日紀錄詳情">
             <span class="log-pill">持平</span>
-            <span class="log-line">12月15日 · 賽後復操，休整有序</span>
+            <span class="log-line">12月15日（星期二） · 賽後復操，休整有序</span>
             <span class="log-chev" aria-hidden="true">▸</span>
           </button>
           <div class="log-detail" hidden>
@@ -887,9 +887,9 @@
           </div>
         </article>
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月14日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月14日（星期一）每日紀錄詳情">
             <span class="log-pill">回落</span>
-            <span class="log-line">12月14日 · 千四受挫，靜待復操</span>
+            <span class="log-line">12月14日（星期一） · 千四受挫，靜待復操</span>
             <span class="log-chev" aria-hidden="true">▸</span>
           </button>
           <div class="log-detail" hidden>
@@ -898,9 +898,9 @@
           </div>
         </article>
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月13日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月13日（星期日）每日紀錄詳情">
             <span class="log-pill">持平</span>
-            <span class="log-line">12月13日 · 賽日踱步，輕磅出戰</span>
+            <span class="log-line">12月13日（星期日） · 賽日踱步，輕磅出戰</span>
             <span class="log-chev" aria-hidden="true">▸</span>
           </button>
           <div class="log-detail" hidden>
@@ -909,9 +909,9 @@
           </div>
         </article>
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月12日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月12日（星期六）每日紀錄詳情">
             <span class="log-pill">持平</span>
-            <span class="log-line">12月12日 · 賽前快踱，步伐如常</span>
+            <span class="log-line">12月12日（星期六） · 賽前快踱，步伐如常</span>
             <span class="log-chev" aria-hidden="true">▸</span>
           </button>
           <div class="log-detail" hidden>
@@ -920,9 +920,9 @@
           </div>
         </article>
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月11日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月11日（星期五）每日紀錄詳情">
             <span class="log-pill">持平</span>
-            <span class="log-line">12月11日 · 快踱收操，靜候出賽</span>
+            <span class="log-line">12月11日（星期五） · 快踱收操，靜候出賽</span>
             <span class="log-chev" aria-hidden="true">▸</span>
           </button>
           <div class="log-detail" hidden>
@@ -931,9 +931,9 @@
           </div>
         </article>
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月10日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月10日（星期四）每日紀錄詳情">
             <span class="log-pill">持平</span>
-            <span class="log-line">12月10日 · 快操五八，排位已定</span>
+            <span class="log-line">12月10日（星期四） · 快操五八，排位已定</span>
             <span class="log-chev" aria-hidden="true">▸</span>
           </button>
           <div class="log-detail" hidden>
@@ -942,9 +942,9 @@
           </div>
         </article>
         <article class="log-row">
-          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月9日每日紀錄詳情">
+          <button type="button" class="log-toggle" aria-expanded="false" aria-label="12月9日（星期三）每日紀錄詳情">
             <span class="log-pill">持平</span>
-            <span class="log-line">12月9日 · 快踱兩圈，靜候排位</span>
+            <span class="log-line">12月9日（星期三） · 快踱兩圈，靜候排位</span>
             <span class="log-chev" aria-hidden="true">▸</span>
           </button>
           <div class="log-detail" hidden>
